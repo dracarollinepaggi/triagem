@@ -163,7 +163,7 @@
   const form = $("form"), pronto = $("pronto"), aviso = $("aviso"), btn = $("concluir");
   const hoje = new Date(); hoje.setMinutes(hoje.getMinutes() - hoje.getTimezoneOffset());
   if (!$("data").value) $("data").value = hoje.toISOString().slice(0, 10);
-  $("wa").href = `https://wa.me/${WHATSAPP}`;
+  $("wa").href = `https://wa.me/${WHATSAPP}?text=` + encodeURIComponent("Vim do questionário de fibromialgia, quero saber mais sobre");
 
   form.addEventListener("change", e => {
     const li = e.target.closest(".falta"); if (li) li.classList.remove("falta");
